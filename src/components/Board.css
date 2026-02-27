@@ -1,0 +1,48 @@
+.board {
+  flex: 1;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 16px;
+  min-height: 0;
+}
+
+.board__lists {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  min-height: 200px;
+}
+
+.board__add-list {
+  flex-shrink: 0;
+  width: 280px;
+  min-height: 80px;
+  border: 2px dashed var(--border);
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+.board__add-list:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--bg-list);
+}
+
+.board__overlay-card,
+.board__overlay-list {
+  padding: 12px 16px;
+  background: var(--bg-card);
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  box-shadow: 0 8px 24px var(--shadow-lg);
+  cursor: grabbing;
+}
+.board__overlay-list {
+  width: 280px;
+}
+
+@media (max-width: 640px) {
+  .board__add-list {
+    width: 260px;
+  }
+}

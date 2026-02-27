@@ -1,0 +1,10 @@
+/* Base reset – theme variables and body are in theme.css */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+#root {
+  min-height: 100vh;
+}
