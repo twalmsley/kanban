@@ -45,7 +45,7 @@ The built app is in `dist/`. Serve that folder over HTTPS (or localhost) for the
 ## How to use
 
 - **Board**: One board is created by default. Its title is shown in the header.
-- **Lists**: Click **+ Add list** to add a column. Click a list title to edit it. Use the **⋮** button on a list header to remove that list (and all its cards). Drag the list header (grip on the left) to reorder columns.
+- **Lists**: Click **+ Add list** to add a column. Click a list title to edit it. Use the **Delete** button on a list header to remove that list (you’ll be asked to confirm) (and all its cards). Drag the list header (grip on the left) to reorder columns.
 - **Cards**: Click **+ Card** on a list to add a card. Click a card to edit title, description, and due date; use **Delete** in the editor to remove the card. Drag the card handle (top-right) to move cards between lists or reorder within a list.
 - **Offline**: Load the app once while online so the Service Worker and cache are installed. After that, you can use the board without a connection; changes are saved to IndexedDB and persist when you come back online.
 - **Import/Export**: Use **Export** in the header to download the current board as JSON. Use **Import** to choose a JSON file and replace the current board with its contents (same format as export).

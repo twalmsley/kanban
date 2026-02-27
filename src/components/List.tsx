@@ -85,10 +85,17 @@ function ListHeader({
         <button
           type="button"
           className="secondary list__btn-delete"
-          onClick={() => onDeleteList(list.id)}
+          onClick={() => {
+            const message = list.title
+              ? `Delete the list "${list.title}" and all its cards? This cannot be undone.`
+              : 'Delete this list and all its cards? This cannot be undone.'
+            if (window.confirm(message)) {
+              onDeleteList(list.id)
+            }
+          }}
           aria-label="Delete list"
         >
-          ⋮
+          Delete
         </button>
       </div>
     </div>
