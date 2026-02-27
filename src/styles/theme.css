@@ -11,6 +11,10 @@
   --accent-hover: #1d4ed8;
   --shadow: rgba(0, 0, 0, 0.08);
   --shadow-lg: rgba(0, 0, 0, 0.12);
+  --drag-handle-bg: #e2e8f0;
+  --drag-handle-icon: #64748b;
+  --drag-handle-bg-hover: #cbd5e1;
+  --drag-handle-icon-hover: #475569;
 }
 
 [data-theme="dark"] {
@@ -25,6 +29,10 @@
   --accent-hover: #60a5fa;
   --shadow: rgba(0, 0, 0, 0.3);
   --shadow-lg: rgba(0, 0, 0, 0.5);
+  --drag-handle-bg: #475569;
+  --drag-handle-icon: #cbd5e1;
+  --drag-handle-bg-hover: #64748b;
+  --drag-handle-icon-hover: #f1f5f9;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -40,6 +48,10 @@
     --accent-hover: #60a5fa;
     --shadow: rgba(0, 0, 0, 0.3);
     --shadow-lg: rgba(0, 0, 0, 0.5);
+    --drag-handle-bg: #475569;
+    --drag-handle-icon: #cbd5e1;
+    --drag-handle-bg-hover: #64748b;
+    --drag-handle-icon-hover: #f1f5f9;
   }
 }
 

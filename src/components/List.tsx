@@ -50,7 +50,16 @@ function ListHeader({
 
   return (
     <div ref={setNodeRef} style={style} className={`list__header ${isDragging ? 'list__header--dragging' : ''}`}>
-      <div className="list__header-drag" {...attributes} {...listeners} aria-label="Drag list" />
+      <div className="list__header-drag" {...attributes} {...listeners} aria-label="Drag list">
+        <svg className="list__header-drag-icon" viewBox="0 0 10 16" fill="currentColor" aria-hidden>
+          <circle cx="3.5" cy="3.5" r="1.25" />
+          <circle cx="6.5" cy="3.5" r="1.25" />
+          <circle cx="3.5" cy="8" r="1.25" />
+          <circle cx="6.5" cy="8" r="1.25" />
+          <circle cx="3.5" cy="12.5" r="1.25" />
+          <circle cx="6.5" cy="12.5" r="1.25" />
+        </svg>
+      </div>
       {editing ? (
         <input
           value={title}

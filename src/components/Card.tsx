@@ -102,7 +102,16 @@ export function Card({ card, onUpdate, onDelete }: CardProps) {
         </div>
       ) : (
         <>
-          <div className="card__handle" {...attributes} {...listeners} aria-label="Drag card" />
+          <div className="card__handle" {...attributes} {...listeners} aria-label="Drag card">
+            <svg className="card__handle-icon" viewBox="0 0 10 16" fill="currentColor" aria-hidden>
+              <circle cx="3.5" cy="3.5" r="1.25" />
+              <circle cx="6.5" cy="3.5" r="1.25" />
+              <circle cx="3.5" cy="8" r="1.25" />
+              <circle cx="6.5" cy="8" r="1.25" />
+              <circle cx="3.5" cy="12.5" r="1.25" />
+              <circle cx="6.5" cy="12.5" r="1.25" />
+            </svg>
+          </div>
           <div className="card__content" onClick={() => setEditing(true)}>
             <span className="card__title">{card.title || 'Untitled'}</span>
             {card.labels.length > 0 && (
